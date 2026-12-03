@@ -1,0 +1,1 @@
+window.HANBANGUL_CONFIG={};

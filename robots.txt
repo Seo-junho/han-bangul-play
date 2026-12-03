@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Preview HTML sends noindex. Do not block social crawlers.
